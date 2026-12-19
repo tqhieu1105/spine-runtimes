@@ -122,7 +122,7 @@ Vector2 SpineBone::world_to_local(Vector2 world_position) {
 Vector2 SpineBone::world_to_parent(Vector2 world_position) {
 	SPINE_CHECK(get_spine_object(), Vector2())
 	float x, y;
-	get_spine_object()->worldToParent(world_position.x, world_position.y, x, y);
+	get_spine_object()->worldToLocal(world_position.x, world_position.y, x, y); // patched: 4.1 khong co worldToParent
 	return Vector2(x, y);
 }
 
@@ -136,7 +136,7 @@ Vector2 SpineBone::local_to_world(Vector2 local_position) {
 Vector2 SpineBone::parent_to_world(Vector2 local_position) {
 	SPINE_CHECK(get_spine_object(), Vector2())
 	float x, y;
-	get_spine_object()->parentToWorld(local_position.x, local_position.y, x, y);
+	get_spine_object()->localToWorld(local_position.x, local_position.y, x, y); // patched: 4.1 khong co parentToWorld
 	return Vector2(x, y);
 }
 

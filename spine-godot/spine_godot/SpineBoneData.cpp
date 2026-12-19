@@ -199,15 +199,15 @@ void SpineBoneData::set_color(Color color) {
 
 String SpineBoneData::get_icon() {
 	SPINE_CHECK(get_spine_object(), "")
-	return get_spine_object()->getIcon().buffer();
+	return ""; // stub: BoneData::getIcon la 4.2-only
 }
 
 bool SpineBoneData::is_visible() {
 	SPINE_CHECK(get_spine_object(), true)
-	return get_spine_object()->isVisible();
+	return true; // stub: BoneData::isVisible la 4.2-only
 }
 
 void SpineBoneData::set_visible(bool v) {
 	SPINE_CHECK(get_spine_object(), )
-	get_spine_object()->setVisible(v);
+	(void) v; // stub: BoneData::setVisible la 4.2-only
 }
