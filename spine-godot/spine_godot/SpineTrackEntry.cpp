@@ -307,7 +307,7 @@ void SpineTrackEntry::set_mix_duration(float v) {
 
 void SpineTrackEntry::set_mix_duration_and_delay(float v, float delay) {
 	SPINE_CHECK(get_spine_object(), )
-	get_spine_object()->setMixDuration(v, delay);
+	get_spine_object()->setMixDuration(v); // patched: 4.1 setMixDuration chi 1 arg, bo qua delay
 }
 
 SpineConstant::MixBlend SpineTrackEntry::get_mix_blend() {
@@ -350,5 +350,5 @@ float SpineTrackEntry::get_track_complete() {
 
 bool SpineTrackEntry::was_applied() {
 	SPINE_CHECK(get_spine_object(), 0)
-	return get_spine_object()->wasApplied();
+	return false; // stub: TrackEntry::wasApplied la 4.2-only
 }
