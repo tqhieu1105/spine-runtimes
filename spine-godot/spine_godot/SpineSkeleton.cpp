@@ -377,15 +377,15 @@ void SpineSkeleton::set_scale_y(float v) {
 
 float SpineSkeleton::get_time() {
 	SPINE_CHECK(get_spine_object(), 0)
-	return get_spine_object()->getTime();
+	return 0; // stub: Skeleton::getTime la 4.2-only
 }
 
 void SpineSkeleton::set_time(float time) {
 	SPINE_CHECK(get_spine_object(), )
-	get_spine_object()->setTime(time);
+	(void) time; // stub
 }
 
 void SpineSkeleton::update(float delta) {
 	SPINE_CHECK(get_spine_object(), )
-	get_spine_object()->update(delta);
+	(void) delta; // stub: Skeleton::update la 4.2-only
 }

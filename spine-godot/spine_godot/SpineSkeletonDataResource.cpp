@@ -812,10 +812,10 @@ float SpineSkeletonDataResource::get_fps() const {
 
 float SpineSkeletonDataResource::get_reference_scale() const {
 	SPINE_CHECK(skeleton_data, 100);
-	return skeleton_data->getReferenceScale();
+	return 1.0f; // stub: SkeletonData::getReferenceScale la 4.2-only
 }
 
 void SpineSkeletonDataResource::set_reference_scale(float reference_scale) {
 	SPINE_CHECK(skeleton_data, )
-	skeleton_data->setReferenceScale(reference_scale);
+	(void) reference_scale; // stub
 }
